@@ -1,0 +1,34 @@
+name: Hata bildir
+description: Ponte beklediğin gibi çalışmadıysa
+labels: [bug]
+body:
+  - type: textarea
+    id: ne
+    attributes:
+      label: Ne oldu?
+      description: Ne yaptığını, ne beklediğini ve ne olduğunu yaz. Ekran görüntüsünü buraya sürükleyebilirsin.
+      placeholder: iPhone’dan video gönderdim, yarıda kaldı.
+    validations:
+      required: true
+  - type: input
+    id: surum
+    attributes:
+      label: Ponte sürümü
+      placeholder: 1.3.0
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: telefon
+    attributes:
+      label: Telefon
+      placeholder: iPhone 13, Safari
+  - type: markdown
+    attributes:
+      value: Yazdıkların ve eklediğin görüntüler herkese açıktır. Kişisel bilgi varsa önce kapat.
